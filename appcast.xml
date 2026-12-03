@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- newest first -->
     <item>
+      <title>Deepkoi 1.6.0</title>
+      <pubDate>Thu, 03 Dec 2026 08:36:18 +0000</pubDate>
+      <sparkle:version>202612031536</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://aslandev2k.github.io/deepkoi-home/notes/1.6.0.html</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/aslandev2k/deepkoi-home/releases/download/v1.6.0/Deepkoi-1.6.0.dmg" type="application/octet-stream" sparkle:edSignature="ATMDAZ4c2O9bcW4CCwMKWzS31bO+IknuSzPfHF6xywhoUIgNJHNOtBbc5KoEao1lD1W6aBI0NQFzH4KHzx3DBA==" length="18022041"/>
+    </item>
+    <item>
       <title>Deepkoi 1.5.1</title>
       <pubDate>Wed, 02 Dec 2026 10:10:03 +0000</pubDate>
       <sparkle:version>202612021709</sparkle:version>
