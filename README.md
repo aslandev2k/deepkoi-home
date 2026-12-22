@@ -12,25 +12,41 @@ Needs macOS 26 or later on a Mac with Apple silicon.
 ## Features
 
 ### Focus sessions
-- Start a session on a task from the sticky bar, the menu bar, the
-  start-session popup (Option-Space, changeable), or the dashboard.
+- Start a session on a task from the sticky bar, the menu bar item, the
+  start-session popup (Option-Space, changeable), the dashboard, or a
+  Calendar event.
 - Take a break or report an interruption with a reason, then resume in one
   click.
 - At time's up, extend the session or end it, from the sticky bar or the
   notification.
 - End a session with a note on what you got done, and mark the task done
   at the same time.
-- The sticky bar always shows what you are working on. Double-click it to
-  open the task in focus.
+- The sticky bar shows what you are working on, and hides while a browser
+  is full screen. Double-click it to open the task in focus.
+- Show the sticky bar, a menu bar item with the time left and a quick
+  dropdown, or both. A new install shows the sticky bar only; change it in
+  Settings > Sticky bar.
 - Full screen focus mode.
+- The main window goes to the Dock when a session starts, unless you turn
+  that off in Settings > Focus.
 - Sessions pause on their own when you step away, and a reminder tells you
-  when a break runs long.
+  when a break runs long. When the sticky bar sits idle for 15 minutes
+  while you use the Mac, it nudges you to start.
 - Background music while you focus, from mp3 files you add in Settings.
 
 ### Epics and tasks
 - Group tasks into epics, each with its own color and icon.
-- Create, edit, move, finish, reopen, and delete tasks, with rich text
-  notes.
+- Create, edit, move, finish, reopen, and delete tasks.
+- Write a task's content with headings, lists, quotes, dividers, and links:
+  type "/", select text, or open the formatting toolbar.
+- Open a task as a sticky note: a small window you can edit, pin above every
+  app, collapse, and resize.
+
+### Calendar
+- Plan your week with events, each with its own title or a task from your
+  list. Drag them to move or resize them.
+- Repeat an event every day or on the weekdays you choose.
+- Start a session from an event, and get a notification when one starts.
 
 ### Where your time goes
 - Dashboard: today's focus, the streak, what distracted you, and your last
@@ -41,11 +57,10 @@ Needs macOS 26 or later on a Mac with Apple silicon.
   week, a month, or a year, filtered by epic.
 
 ### On your Mac
-- Menu bar item with the time left and a quick dropdown.
 - Launch at login. The app and the sticky bar keep running when the main
   window closes.
-- Settings for the accent color, focus, the sticky bar, epics, music,
-  sounds, and optional features.
+- Settings for the accent color, focus, the sticky bar, sticky notes, epics,
+  music, sounds, and optional features.
 - Everything stays in `~/Library/Application Support/Deepkoi/`.
 - Deepkoi > Check for Updates (Option-Command-U) finds a newer version,
   shows what is new, and installs it. Your data is backed up first.
