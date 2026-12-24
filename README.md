@@ -43,8 +43,10 @@ Needs macOS 26 or later on a Mac with Apple silicon.
   app, collapse, and resize.
 
 ### Calendar
-- Plan your week with events, each with its own title or a task from your
-  list. Drag them to move or resize them.
+- Plan events, each with its own title or a task from your list. Drag them
+  to move or resize them.
+- See them as a week, the next 3 or 7 days, a whole month, or an agenda.
+- Open an event to read its task's content and past sessions.
 - Repeat an event every day or on the weekdays you choose.
 - Start a session from an event, and get a notification when one starts.
 
