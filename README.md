@@ -46,6 +46,7 @@ Needs macOS 26 or later on a Mac with Apple silicon.
 - Plan events, each with its own title or a task from your list. Drag them
   to move or resize them.
 - See them as a week, the next 3 or 7 days, a whole month, or an agenda.
+- Set your working hours to see and plan only that part of the day.
 - Open an event to read its task's content and past sessions.
 - Repeat an event every day or on the weekdays you choose.
 - Start a session from an event, and get a notification when one starts.
@@ -61,8 +62,8 @@ Needs macOS 26 or later on a Mac with Apple silicon.
 ### On your Mac
 - Launch at login. The app and the sticky bar keep running when the main
   window closes.
-- Settings for the accent color, focus, the sticky bar, sticky notes, epics,
-  music, sounds, and optional features.
+- Settings for the accent color, focus, the Calendar, the sticky bar, sticky
+  notes, epics, music, sounds, and optional features.
 - Everything stays in `~/Library/Application Support/Deepkoi/`.
 - Deepkoi > Check for Updates (Option-Command-U) finds a newer version,
   shows what is new, and installs it. Your data is backed up first.
