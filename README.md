@@ -35,8 +35,11 @@ Needs macOS 26 or later on a Mac with Apple silicon.
 - Background music while you focus, from mp3 files you add in Settings.
 
 ### Epics and tasks
-- Group tasks into epics, each with its own color and icon.
+- Group tasks into epics, each with its own color, icon and total focus.
+  Restore a deleted epic that has sessions.
 - Create, edit, move, finish, reopen, and delete tasks.
+- Put tasks and epics in your own order, by drag (macOS 27 or later) or
+  with Move Up and Move Down.
 - Write a task's content with headings, lists, quotes, dividers, and links:
   type "/", select text, or open the formatting toolbar.
 - Open a task as a sticky note: a small window you can edit, pin above every
@@ -63,7 +66,7 @@ Needs macOS 26 or later on a Mac with Apple silicon.
 - Launch at login. The app and the sticky bar keep running when the main
   window closes.
 - Settings for the accent color, focus, the Calendar, the sticky bar, sticky
-  notes, epics, music, sounds, and optional features.
+  notes, music, sounds, and optional features.
 - Everything stays in `~/Library/Application Support/Deepkoi/`.
 - Deepkoi > Check for Updates (Option-Command-U) finds a newer version,
   shows what is new, and installs it. Your data is backed up first.
